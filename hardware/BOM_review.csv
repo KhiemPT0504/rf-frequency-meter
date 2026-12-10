@@ -1,0 +1,42 @@
+﻿Ref,Qty,Tên/footprint dự kiến,Mã/giá trị,Trạng thái/Ghi chú,X mm,Y mm,Nets
+C4,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",66.802,60.071,1=$1N17; 2=$1N16
+C5,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",81.661,65.151,1=3V3_RF; 2=GND
+C6,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",86.582,65.109,1=3V3_RF; 2=GND
+C7,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",106.807,65.786,1=3V3_RF; 2=GND
+C8,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",122.808,65.617,1=3V3_RF; 2=GND
+C9,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",58.384,16.019,1=$1N73; 2=GND
+C10,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",62.103,15.875,1=$1N73; 2=GND
+C11,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",67.31,16.129,1=3V3_MCU; 2=GND
+C12,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",71.12,16.002,1=3V3_MCU; 2=GND
+C13,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",77.343,34.798,1=3V3_RF; 2=GND
+C14,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",81.134,34.353,1=3V3_RF; 2=GND
+C15,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",79.883,26.924,1=ESP_EN; 2=GND
+C16,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",120.459,48.806,1=3V3_MCU; 2=GND
+C17,1,"Tụ gốm MLCC SMD, footprint gần 0805",Chưa biết,"Cần BOM; kiểm tra điện dung, điện áp và loại điện môi",125.038,48.806,1=3V3_MCU; 2=GND
+D5,1,Diode kẹp/bảo vệ 3 chân SOT-23,Chưa biết,Ứng viên họ BAT54S nếu pinout khớp; không đặt trước,70.612,53.34,1=GND; 2=3V3_RF; 3=$1N17
+H1,1,Header 1x4 2.54 mm xuyên lỗ,3V3/GND/TX/RX,Kiểm tra hướng và chiều cao,121.92,17.78,1=3V3_MCU; 2=GND; 3=UART_TX; 4=UART_RX
+J1,1,Đầu nối coax RF 5 chân xuyên lỗ,Ứng viên SMA female PCB 50 ohm,Bốn chân GND vuông 5.08 mm; so footprint,54.864,59.436,1=GND; 2=GND; 3=GND; 4=GND; 5=$1N16
+J2,1,Header 1x2 2.54 mm xuyên lỗ,Chưa biết,Có thể dùng jumper nếu sơ đồ yêu cầu,61.839,58.616,1=$1N16; 2=$1N2
+LED1,1,LED SMD,Chưa biết màu/cực tính,Pad cách 2.10 mm; kiểm tra 0805/1206,81.407,15.621,1=$1N90; 2=GND
+LED2,1,LED SMD,Chưa biết màu/cực tính,Kiểm tra footprint,110.997,16.063,1=GND; 2=$1N98
+R1,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,72.121,60.109,1=$1N17; 2=$1N24
+R2,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,77.343,64.77,1=$1N24; 2=3V3_RF
+R3,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,77.777,55.314,1=GND; 2=$1N24
+R4,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,61.839,52.25,1=GND; 2=$1N2
+R5,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,90.042,56.965,1=GND; 2=$1N44
+R6,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,93.853,64.389,1=CNT_CLR_N; 2=3V3_RF
+R7,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,60.543,34.567,1=$1N84; 2=GND
+R8,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,64.908,34.44,1=$1N83; 2=GND
+R9,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,76.2,15.494,1=$1N90; 2=3V3_MCU
+R10,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,76.19,27.138,1=3V3_MCU; 2=ESP_EN
+R11,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,102.034,17.994,1=3V3_MCU; 2=ESP_BOOT
+R12,1,"Điện trở SMD, footprint gần 1206",Chưa biết,Cần BOM; kiểm tra trị số và công suất,111.251,19.396,1=$1N98; 2=LED_STAT
+SW1,1,Nút nhấn tact SMD 4 chân,RESET/EN,Pad tâm cách 8.0 x 4.5 mm,92.964,28.067,1=ESP_EN; 2=ESP_EN; 3=GND; 4=GND
+SW2,1,Nút nhấn tact SMD 4 chân,BOOT,So footprint và cặp chân,92.837,18.288,1=ESP_BOOT; 2=ESP_BOOT; 3=GND; 4=GND
+U1,1,IC xử lý/gate đầu vào SOT-23-6,Chưa biết,Không chọn mã khi chưa có datasheet đúng chân 6/5,83.947,59.436,1=3V3_RF; 2=GND; 3=$1N24; 4=$1N44; 5=GATE_EN; 6=3V3_RF
+U2,1,Dual D flip-flop SOIC-14 pitch 1.27 mm,Ứng viên 74LVC74AD / SN74LVC74ADR,Pinout khớp; xác nhận tốc độ/part number,100.457,59.055,1=CNT_CLR_N; 2=$1N50; 3=$1N44; 4=3V3_RF; 5=Q0; 6=$1N50; 7=GND; 8=$1N56; 9=Q1; 10=3V3_RF; 11=$1N50; 12=$1N56; 13=CNT_CLR_N; 14=3V3_RF
+U3,1,Dual D flip-flop SOIC-14 pitch 1.27 mm,Ứng viên 74LVC74AD / SN74LVC74ADR,Pinout khớp; xác nhận tốc độ/part number,116.459,58.42,1=CNT_CLR_N; 2=$1N58; 3=$1N56; 4=3V3_RF; 5=Q2; 6=$1N58; 7=GND; 8=PCNT_IN; 9=Q3; 10=3V3_RF; 11=$1N58; 12=PCNT_IN; 13=CNT_CLR_N; 14=3V3_RF
+U4,1,LDO 3.3 V SOT-223,Ứng viên AMS1117-3.3,"Pin 1 GND, 2/4 OUT, 3 IN; xác nhận tụ và dòng",65.151,23.749,1=GND; 2=3V3_MCU; 3=$1N73; 4=3V3_MCU
+U5,1,Ferrite bead hoặc điện trở 0 ohm SMD,Chưa biết,Nối 3V3_MCU với 3V3_RF; footprint gần 0805,73.151,34.716,1=3V3_MCU; 2=3V3_RF
+U6,1,Module ESP32 38 chân + pad GND,Ứng viên ESP32-WROOM-32 / 32E,"Đối chiếu antenna, pinout, flash và footprint",117.221,34.544,1=GND; 2=3V3_MCU; 3=ESP_EN; 4=NET_1; 5=NET_2; 6=Q0; 7=Q1; 8=Q2; 9=Q3; 10=PCNT_IN; 11=GATE_EN; 12=CNT_CLR_N; 13=NET_3; 14=NET_4; 15=GND; 16=NET_5; 17=NET_6; 18=NET_7; 19=NET_8; 20=NET_9; 21=NET_10; 22=NET_11; 23=NET_12; 24=NET_13; 25=ESP_BOOT; 26=LED_STAT; 27=NET_14; 28=NET_15; 29=NET_16; 30=NET_17; 31=NET_18; 32=NET_19; 33=NET_20; 34=UART_RX; 35=UART_TX; 36=NET_21; 37=NET_22; 38=GND; 39=GND
+USB1,1,Ổ USB-C nguồn 6 chân + shield,Ứng viên USB-C 6P power only,"Hai VBUS, hai GND, hai CC; so chân giữ và footprint",53.213,24.13,0=GND; 1=GND; 2=$1N73; 3=$1N84; 4=$1N83; 5=$1N73; 6=GND
