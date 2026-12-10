@@ -1,0 +1,18 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.apk
+*.aab
+*.msix
+**/__pycache__/
+.env
+*.pfx
+*.keystore
+docs/MedTech_reference_PRIVATE.pdf
+rf_measurements_*.csv
+history.json
+# Local device configuration and build logs
+*.log
+docs/*_PRIVATE.pdf
